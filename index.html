@@ -1,0 +1,845 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="dis/output.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <body class="bg-fun text-slate-900">
+        <!-- Header -->
+        <header class="w-full sticky top-0 z-50">
+            <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+                <div class="mt-4 rounded-2xl border border-slate-200 bg-white/75 backdrop-blur shadow-sm">
+                    <div class="flex items-center justify-between px-4 sm:px-5 py-3">
+                        <a href="#top" class="flex items-center gap-3 focus-ring rounded-xl">
+                            <div class="flex flex-col leading-tight">
+                                <span class="font-semibold tracking-tight">RosarioVets</span>
+                                <span class="text-sm text-slate-600">Friendly care in Rosario, LU</span>
+                            </div>
+                        </a>
+
+                        <nav class="hidden md:flex items-center gap-1">
+                            <a href="#about"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">About</a>
+                            <a href="#services"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">Services</a>
+                            <a href="#why"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">Why
+                                Us</a>
+                            <a href="#reviews"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">Reviews</a>
+                            <a href="#team"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">Team</a>
+                            <a href="#faq"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">FAQ</a>
+                            <a href="#book"
+                                class="px-3 py-2 text-sm text-slate-700 hover:text-slate-900 rounded-lg focus-ring">Contact</a>
+                        </nav>
+
+                        <div class="flex items-center gap-2">
+                            <a href="https://www.facebook.com/"
+                                class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold shadow-sm hover:bg-emerald-700 focus-ring">
+                                Book
+                            </a>
+                            <button id="menuBtn"
+                                class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-200 bg-white/70 hover:bg-white focus-ring"
+                                aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu" type="button">
+                                <span class="text-slate-700">☰</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="mobileMenu" class="md:hidden hidden px-4 pb-4">
+                        <div class="flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white/80 p-3">
+                            <a href="#about"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">About</a>
+                            <a href="#services"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">Services</a>
+                            <a href="#why" class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">Why
+                                Us</a>
+                            <a href="#reviews"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">Reviews</a>
+                            <a href="#team"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">Team</a>
+                            <a href="#faq"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">FAQ</a>
+                            <a href="#book"
+                                class="px-3 py-2 rounded-xl hover:bg-slate-50 text-slate-700 focus-ring">Contact</a>
+
+                            <a href="#book"
+                                class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 focus-ring">
+                                Book Appointment
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="top" class="pb-20 sm:pb-0">
+            <!-- HERO -->
+            <section class="w-full relative">
+                <div class="bubble b1"></div>
+                <div class="bubble b2"></div>
+
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-12 sm:pb-16">
+                    <div class="flex flex-col lg:flex-row gap-10 items-stretch">
+                        <!-- Copy -->
+                        <div class="flex-1 flex flex-col justify-center">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span
+                                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                                    🐾 <span class="font-medium">Same-day</span> appointments
+                                </span>
+                            </div>
+
+                            <h1
+                                class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900">
+                                Compassionate Veterinary Care in <span class="accent-underline">Rosario, La Union</span>
+                            </h1>
+
+                            <p class="mt-4 text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl">
+                                Friendly, fear-free handling and clear guidance—so you feel confident and your pet feels
+                                safe.
+                            </p>
+
+                            <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                                <a href="https://www.facebook.com/" target="_blank"
+                                    class="inline-flex items-center justify-center px-5 py-3 rounded-2xl bg-emerald-600 text-white font-semibold shadow-sm hover:bg-emerald-700 focus-ring">
+                                    Book Appointment
+                                </a>
+                                <a href="#services"
+                                    class="inline-flex items-center justify-center px-5 py-3 rounded-2xl border border-slate-200 bg-white/80 text-slate-900 font-semibold hover:bg-white focus-ring">
+                                    Our Services
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Image panel -->
+                        <div class="flex-1">
+                            <div class="rounded-[2rem] border border-slate-200 bg-white/80 shadow-sm overflow-hidden">
+                                <!-- Replace with optimized WebP in production -->
+                                <img src="img/heroImg.png" alt="Veterinarian smiling while holding a pet."
+                                    class="w-full h-[320px] sm:h-[420px] object-cover" loading="lazy" />
+
+                                <div class="p-5 sm:p-6 border-t border-slate-200">
+                                    <div class="flex flex-col sm:flex-row gap-3">
+                                        <div class="flex-1 rounded-2xl border border-slate-200 bg-white p-4 lift">
+                                            <p class="text-sm font-semibold text-slate-900">Fear-free handling</p>
+                                            <p class="mt-1 text-sm text-slate-700">We slow down for nervous pets.</p>
+                                        </div>
+                                        <div class="flex-1 rounded-2xl border border-slate-200 bg-white p-4 lift">
+                                            <p class="text-sm font-semibold text-slate-900">Clear explanations</p>
+                                            <p class="mt-1 text-sm text-slate-700">No confusing jargon—just next steps.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WHY CHOOSE US (friendlier list) -->
+            <section id="why" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                        <div class="flex flex-col">
+                            <div
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                                ✨ Why choose us
+                            </div>
+                            <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                                Small clinic feel, big-care standards.
+                            </h2>
+                            <p class="mt-2 text-slate-700 max-w-2xl">
+                                Easy-to-scan benefits that make people pick you.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 flex flex-col lg:flex-row gap-4">
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-start gap-3">
+                                <div class="h-11 w-11 rounded-2xl bg-emerald-600/10 flex items-center justify-center">
+                                    <span class="text-emerald-700">🫶</span>
+                                </div>
+                                <div>
+                                    <p class="font-extrabold text-slate-900">Fear-free certified (if true)</p>
+                                    <p class="mt-1 text-slate-700">We slow down, reward, and reduce stress.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-start gap-3">
+                                <div class="h-11 w-11 rounded-2xl bg-purple-500/15 flex items-center justify-center">
+                                    <span class="text-purple-700">🧪</span>
+                                </div>
+                                <div>
+                                    <p class="font-extrabold text-slate-900">In-house diagnostics</p>
+                                    <p class="mt-1 text-slate-700">Faster answers, faster relief.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-start gap-3">
+                                <div class="h-11 w-11 rounded-2xl bg-amber-500/15 flex items-center justify-center">
+                                    <span class="text-amber-700">🧾</span>
+                                </div>
+                                <div>
+                                    <p class="font-extrabold text-slate-900">Transparent pricing</p>
+                                    <p class="mt-1 text-slate-700">We explain costs before proceeding when possible.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 flex flex-col lg:flex-row gap-4">
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-start gap-3">
+                                <div class="h-11 w-11 rounded-2xl bg-blue-600/10 flex items-center justify-center">
+                                    <span class="text-blue-700">📅</span>
+                                </div>
+                                <div>
+                                    <p class="font-extrabold text-slate-900">Same-day appointments</p>
+                                    <p class="mt-1 text-slate-700">Ask for openings during clinic hours.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-emerald-200 bg-emerald-50/70 p-6 shadow-sm">
+                            <div class="flex items-start gap-3">
+                                <div
+                                    class="h-11 w-11 rounded-2xl bg-white/70 border border-emerald-200 flex items-center justify-center">
+                                    <span class="text-emerald-700">💬</span>
+                                </div>
+                                <div>
+                                    <p class="font-extrabold text-slate-900">Clear, kind communication</p>
+                                    <p class="mt-1 text-slate-700">We keep it simple: what it is, what to do next.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+                        <div class="flex-1">
+                            <div
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                                About the clinic
+                            </div>
+
+                            <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                                A warm, neighborhood clinic with big-heart care.
+                            </h2>
+
+                            <p class="mt-3 text-slate-700 leading-relaxed max-w-2xl">
+                                RosarioVets was built to make vet visits feel less scary—for pets and for fur parents.
+                                We focus on preventive care,
+                                calm handling, and honest communication.
+                            </p>
+
+                            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                                <div class="flex-1 rounded-3xl border border-slate-200 bg-white/80 p-5 lift">
+                                    <p class="text-sm font-semibold text-slate-900">Experience</p>
+                                    <p class="mt-1 text-sm text-slate-700">10+ years of veterinary practice.</p>
+                                </div>
+                                <div class="flex-1 rounded-3xl border border-slate-200 bg-white/80 p-5 lift">
+                                    <p class="text-sm font-semibold text-slate-900">Philosophy</p>
+                                    <p class="mt-1 text-sm text-slate-700">Preventive-first + fear-free handling.</p>
+                                </div>
+                                <!-- <div class="flex-1 rounded-3xl border border-slate-200 bg-white/80 p-5 lift">
+                                    <p class="text-sm font-semibold text-slate-900">Credentials</p>
+                                    <p class="mt-1 text-sm text-slate-700">Licensed vets • (AAHA/certs if applicable).
+                                    </p>
+                                </div> -->
+                            </div>
+                        </div>
+
+
+                        <!-- Lead vet highlight -->
+                        <div class="flex-1 relative">
+                            <div class="bubble b3"></div>
+                            <div
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 shadow-sm overflow-hidden relative">
+                                <div class="flex flex-col sm:flex-row gap-4 sm:items-stretch">
+
+                                    <!-- Image wrapper -->
+                                    <div class="md:w-2/3 flex">
+                                        <img src="img/leadVet.png" alt="Headshot of lead veterinarian."
+                                            class="w-full h-[320px] sm:h-[420px] object-cover" loading="lazy" />
+                                    </div>
+
+                                    <!-- Text content -->
+                                    <div class="flex-1 flex flex-col md:w-1/3 justify-center">
+                                        <p class="text-sm text-slate-700">Lead Veterinarian</p>
+                                        <p class="mt-1 text-lg font-extrabold text-slate-900">
+                                            Dr. Josephine Ang, DVM
+                                        </p>
+                                        <p class="mt-1 text-sm text-slate-700">
+                                            Preventive care • Client education • Calm handling
+                                        </p>
+                                        <p class="mt-3 text-slate-700">
+                                            “I want every pet to feel safe here—and every fur parent to feel informed.”
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SERVICES (more colorful tiles) -->
+            <section id="services" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                        <div class="flex flex-col">
+                            <div
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                                🧩 Services
+                            </div>
+                            <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                                Everything your pet needs—under one friendly roof.
+                            </h2>
+                            <p class="mt-2 text-slate-700 max-w-2xl">
+                                Tap a service to jump to details (optional anchors).
+                            </p>
+                        </div>
+                        <a href="#book"
+                            class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 focus-ring">
+                            Book now
+                        </a>
+                    </div>
+
+                    <div class="mt-6 flex flex-col lg:flex-row gap-4">
+                        <!-- Column 1 -->
+                        <div class="flex-1 flex flex-col gap-4">
+                            <a href="#svc-wellness"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Wellness Exams</h3>
+                                        <p class="mt-2 text-slate-700">Routine checkups to catch issues early.</p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-blue-600/10 flex items-center justify-center">
+                                        <span class="text-blue-700">🩺</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#svc-vaccines"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Vaccinations</h3>
+                                        <p class="mt-2 text-slate-700">Schedules tailored to age and lifestyle.</p>
+                                    </div>
+                                    <div
+                                        class="h-11 w-11 rounded-2xl bg-emerald-600/10 flex items-center justify-center">
+                                        <span class="text-emerald-700">💉</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#svc-dental"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Dental Care</h3>
+                                        <p class="mt-2 text-slate-700">Reduce pain and prevent disease.</p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-amber-500/15 flex items-center justify-center">
+                                        <span class="text-amber-700">🦷</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="flex-1 flex flex-col gap-4">
+                            <a href="#svc-surgery"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Surgery</h3>
+                                        <p class="mt-2 text-slate-700">Safety-first protocols + clear aftercare.</p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-rose-500/15 flex items-center justify-center">
+                                        <span class="text-rose-700">🏥</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#svc-diagnostics"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Diagnostics</h3>
+                                        <p class="mt-2 text-slate-700">X-rays and lab tests to decide faster.</p>
+                                    </div>
+                                    <div
+                                        class="h-11 w-11 rounded-2xl bg-purple-500/15 flex items-center justify-center">
+                                        <span class="text-purple-700">🧪</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#svc-emergency"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Emergency Care</h3>
+                                        <p class="mt-2 text-slate-700">If offered, highlight emergency steps clearly.
+                                        </p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-red-500/15 flex items-center justify-center">
+                                        <span class="text-red-700">🚑</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="flex-1 flex flex-col gap-4">
+                            <a href="#svc-spay"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Spay &amp; Neuter</h3>
+                                        <p class="mt-2 text-slate-700">Gentle guidance for recovery.</p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-sky-500/15 flex items-center justify-center">
+                                        <span class="text-sky-700">✅</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#svc-microchip"
+                                class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift focus-ring">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div>
+                                        <h3 class="font-extrabold text-slate-900">Microchipping</h3>
+                                        <p class="mt-2 text-slate-700">Permanent ID for safer reunions.</p>
+                                    </div>
+                                    <div class="h-11 w-11 rounded-2xl bg-lime-500/15 flex items-center justify-center">
+                                        <span class="text-lime-700">📍</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <div class="rounded-[2rem] border border-emerald-200 bg-emerald-50/70 p-6 shadow-sm">
+                                <p class="text-sm font-semibold text-slate-900">Not sure what to pick?</p>
+                                <p class="mt-2 text-slate-700">Tell us what’s happening and we’ll help you choose the
+                                    right visit.</p>
+                                <a href="#book"
+                                    class="mt-4 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 focus-ring">
+                                    Inquire
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Optional anchors -->
+                    <div class="mt-8 text-xs text-slate-500">
+                        <span id="svc-wellness"></span><span id="svc-vaccines"></span><span id="svc-dental"></span>
+                        <span id="svc-surgery"></span><span id="svc-diagnostics"></span><span id="svc-emergency"></span>
+                        <span id="svc-spay"></span><span id="svc-microchip"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TESTIMONIALS (more playful cards) -->
+            <section id="reviews" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                        <div>
+                            <div
+                                class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                                💛 Reviews
+                            </div>
+                            <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                                Happy pets. Relieved fur parents.
+                            </h2>
+                            <p class="mt-2 text-slate-700 max-w-2xl">
+                                Replace these with your real Google reviews for best conversion impact.
+                            </p>
+                        </div>
+
+                        <a href="#"
+                            class="inline-flex items-center justify-center px-4 py-2 rounded-xl chip text-sm font-semibold text-slate-800 hover:bg-white focus-ring"
+                            aria-label="Link to Google Reviews (add URL)">
+                            See Google Reviews →
+                        </a>
+                    </div>
+
+                    <div class="mt-6 flex flex-col lg:flex-row gap-4">
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center justify-between">
+                                <div class="text-amber-500" aria-label="5 stars">★★★★★</div>
+                                <span class="text-xs text-slate-500">Google</span>
+                            </div>
+                            <p class="mt-3 text-slate-800">
+                                “Super friendly team! My dog was anxious but they were patient and gentle.”
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=200&q=80"
+                                    alt="Pet photo" class="h-10 w-10 rounded-2xl object-cover border border-slate-200"
+                                    loading="lazy" />
+                                <div>
+                                    <p class="text-sm font-extrabold text-slate-900">Myrtle Ducusin</p>
+                                    <p class="text-xs text-slate-600">Dog parent</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center justify-between">
+                                <div class="text-amber-500" aria-label="5 stars">★★★★★</div>
+                                <span class="text-xs text-slate-500">Google</span>
+                            </div>
+                            <p class="mt-3 text-slate-800">
+                                “Clean clinic, clear instructions, and the doctor explained everything in a calm way.”
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=200&q=80"
+                                    alt="Pet photo" class="h-10 w-10 rounded-2xl object-cover border border-slate-200"
+                                    loading="lazy" />
+                                <div>
+                                    <p class="text-sm font-extrabold text-slate-900">Irish Nidoy</p>
+                                    <p class="text-xs text-slate-600">Dog parent</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center justify-between">
+                                <div class="text-amber-500" aria-label="5 stars">★★★★★</div>
+                                <span class="text-xs text-slate-500">Google</span>
+                            </div>
+                            <p class="mt-3 text-slate-800">
+                                “They took great care of my cat and gave helpful follow-up tips. Thank you!”
+                            </p>
+                            <div class="mt-4 flex items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=200&q=80"
+                                    alt="Pet photo" class="h-10 w-10 rounded-2xl object-cover border border-slate-200"
+                                    loading="lazy" />
+                                <div>
+                                    <p class="text-sm font-extrabold text-slate-900">Chris Olsen</p>
+                                    <p class="text-xs text-slate-600">Cat parent</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TEAM -->
+            <section id="team" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                            😊 Meet the team
+                        </div>
+                        <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                            Real people. Real kindness.
+                        </h2>
+                        <p class="mt-2 text-slate-700 max-w-2xl">
+                            Short bios help pet owners feel comfortable before they visit.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 flex flex-col lg:flex-row gap-4">
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center gap-4">
+                                <img src="img/team1.png" alt="Veterinarian headshot"
+                                    class="h-16 w-16 rounded-3xl object-cover border border-slate-200" loading="lazy" />
+                                <div>
+                                    <p class="text-sm text-slate-600">Veterinarian</p>
+                                    <p class="text-lg font-extrabold text-slate-900">Dr. Jenna Martinez, DVM</p>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-slate-700">
+                                Calm, preventive-first care and clear explanations—so you always know the next step.
+                            </p>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center gap-4">
+                                <img src="img/team2.png" alt="Vet tech headshot"
+                                    class="h-16 w-16 rounded-3xl object-cover border border-slate-200" loading="lazy" />
+                                <div>
+                                    <p class="text-sm text-slate-600">Veterinary Technician</p>
+                                    <p class="text-lg font-extrabold text-slate-900">Cristy Gomez</p>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-slate-700">
+                                Gentle handling and comfort support—especially for anxious pets.
+                            </p>
+                        </div>
+
+                        <div class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                            <div class="flex items-center gap-4">
+                                <img src="img/team3.png" alt="Client care staff headshot"
+                                    class="h-16 w-16 rounded-3xl object-cover border border-slate-200" loading="lazy" />
+                                <div>
+                                    <p class="text-sm text-slate-600">Groomer</p>
+                                    <p class="text-lg font-extrabold text-slate-900">Alexander Volk</p>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-slate-700">
+                                Provides gentle bathing, and coat care delivered with patience, precision, and a
+                                stress-free touch.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700">
+                            ❓ FAQ
+                        </div>
+                        <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                            Quick answers, less worry.
+                        </h2>
+                        <p class="mt-2 text-slate-700 max-w-2xl">
+                            Concise, helpful, and easy to scan.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 flex flex-col gap-3">
+                        <details class="group rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm">
+                            <summary
+                                class="flex items-center justify-between cursor-pointer list-none focus-ring rounded-2xl px-2 py-1">
+                                <span class="font-extrabold text-slate-900">When should I vaccinate my puppy?</span>
+                                <span class="text-slate-500 group-open:rotate-180 transition-transform">⌄</span>
+                            </summary>
+                            <div class="mt-3 text-slate-700">
+                                Often starting at 6–8 weeks with boosters every few weeks. We’ll recommend a schedule
+                                based on age and risk.
+                            </div>
+                        </details>
+
+                        <details class="group rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm">
+                            <summary
+                                class="flex items-center justify-between cursor-pointer list-none focus-ring rounded-2xl px-2 py-1">
+                                <span class="font-extrabold text-slate-900">Do you accept pet insurance?</span>
+                                <span class="text-slate-500 group-open:rotate-180 transition-transform">⌄</span>
+                            </summary>
+                            <div class="mt-3 text-slate-700">
+                                If yes, explain process. If no, you can offer official receipts for reimbursement. (Edit
+                                to match your clinic.)
+                            </div>
+                        </details>
+
+                        <details class="group rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm">
+                            <summary
+                                class="flex items-center justify-between cursor-pointer list-none focus-ring rounded-2xl px-2 py-1">
+                                <span class="font-extrabold text-slate-900">What should I bring to my first
+                                    visit?</span>
+                                <span class="text-slate-500 group-open:rotate-180 transition-transform">⌄</span>
+                            </summary>
+                            <div class="mt-3 text-slate-700">
+                                Previous records (if any), current meds, and a note of symptoms/concerns.
+                            </div>
+                        </details>
+
+                        <details class="group rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm">
+                            <summary
+                                class="flex items-center justify-between cursor-pointer list-none focus-ring rounded-2xl px-2 py-1">
+                                <span class="font-extrabold text-slate-900">Do you offer payment plans?</span>
+                                <span class="text-slate-500 group-open:rotate-180 transition-transform">⌄</span>
+                            </summary>
+                            <div class="mt-3 text-slate-700">
+                                If available, list options. Otherwise mention accepted payment methods. (Edit to match.)
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT / BOOKING -->
+            <section id="book" class="w-full">
+                <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 pb-16">
+                    <div class="flex flex-col lg:flex-row gap-6 items-stretch">
+                        <!-- Booking form -->
+                        <div
+                            class="flex-1 rounded-[2rem] border border-slate-200 bg-white/80 shadow-sm overflow-hidden">
+                            <div class="p-6 sm:p-8">
+                                <div
+                                    class="flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700 w-fit">
+                                    📨 Book an appointment
+                                </div>
+                                <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                                    Tell us what you need—We’ll reply with the next schedule.
+                                </h2>
+
+                                <form id="bookingForm" class="mt-6 flex flex-col gap-4"
+                                    aria-label="Appointment booking form">
+                                    <div class="flex flex-col sm:flex-row gap-4">
+                                        <div class="flex-1">
+                                            <label class="text-sm font-semibold text-slate-700" for="name">Full
+                                                Name</label>
+                                            <input id="name" name="name" type="text" required
+                                                class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 focus-ring"
+                                                placeholder="Your name" />
+                                        </div>
+                                        <div class="flex-1">
+                                            <label class="text-sm font-semibold text-slate-700"
+                                                for="phone">Phone</label>
+                                            <input id="phone" name="phone" type="tel" required
+                                                class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 focus-ring"
+                                                placeholder="09xx xxx xxxx" />
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col sm:flex-row gap-4">
+                                        <div class="flex-1">
+                                            <label class="text-sm font-semibold text-slate-700"
+                                                for="email">Email</label>
+                                            <input id="email" name="email" type="email" required
+                                                class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 focus-ring"
+                                                placeholder="you@email.com" />
+                                        </div>
+                                        <div class="flex-1">
+                                            <label class="text-sm font-semibold text-slate-700" for="petType">Pet
+                                                Type</label>
+                                            <select id="petType" name="petType"
+                                                class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 focus-ring">
+                                                <option>Dog</option>
+                                                <option>Cat</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label class="text-sm font-semibold text-slate-700" for="reason">Reason for
+                                            Visit</label>
+                                        <textarea id="reason" name="reason" rows="4" required
+                                            class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 focus-ring"
+                                            placeholder="e.g., vaccines, check-up, vomiting, dental cleaning..."></textarea>
+                                    </div>
+
+                                    <div class="flex flex-col sm:flex-row gap-3">
+                                        <button type="submit"
+                                            class="inline-flex items-center justify-center px-5 py-3 rounded-2xl bg-emerald-600 text-white font-extrabold shadow-sm hover:bg-emerald-700 focus-ring">
+                                            Submit Request
+                                        </button>
+                                        <a href="tel:091812345678"
+                                            class="inline-flex items-center justify-center px-5 py-3 rounded-2xl border border-emerald-200 bg-emerald-50 text-emerald-800 font-extrabold hover:bg-emerald-100 focus-ring">
+                                            Call to Book
+                                        </a>
+                                    </div>
+
+                                    <p id="formStatus" class="text-sm text-slate-700" role="status" aria-live="polite">
+                                    </p>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Contact details + map -->
+                        <div class="flex-1 flex flex-col gap-4">
+                            <div class="rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-sm lift">
+                                <div
+                                    class="flex items-center gap-2 px-3 py-1 rounded-full chip text-sm text-slate-700 w-fit">
+                                    📍 Contact details
+                                </div>
+
+                                <div class="mt-4 flex flex-col gap-2 text-slate-800">
+                                    <p><span class="text-slate-600">Phone:</span> <a
+                                            class="font-extrabold text-emerald-800 hover:text-emerald-900 focus-ring rounded-lg px-1"
+                                            href="tel:091812345678">091812345678</a></p>
+                                    <p><span class="text-slate-600">Email:</span> <a
+                                            class="font-extrabold text-emerald-800 hover:text-emerald-900 focus-ring rounded-lg px-1"
+                                            href="mailto:hello@rosariovets.com">hello@rosariovets.com</a></p>
+                                    <p><span class="text-slate-600">Address:</span> Concepcion, Rosario, La Union</p>
+                                    <p><span class="text-slate-600">Hours:</span> 8:00 AM – 5:00 PM</p>
+                                </div>
+
+                                <div class="mt-5 rounded-2xl border border-slate-200 overflow-hidden bg-slate-50">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3830.912989098967!2d120.4700137749591!3d16.2249123352517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x339173007b47f085%3A0x210e3d22a7ad9dec!2sRosarioVets%20Animal%20Clinic!5e0!3m2!1sen!2sph!4v1772528725082!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+
+
+                            </div>
+
+                            <!-- Final CTA card -->
+                            <div class="rounded-[2rem] border border-emerald-200 bg-emerald-50/70 p-6 shadow-sm">
+                                <h3 class="text-xl font-extrabold text-slate-900">Your pet deserves the best care —
+                                    schedule today.</h3>
+                                <p class="mt-2 text-slate-700">Friendly team, clean standards, and calm handling.</p>
+                                <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                                    <a href="#book"
+                                        class="inline-flex items-center justify-center px-5 py-3 rounded-2xl bg-emerald-600 text-white font-extrabold hover:bg-emerald-700 focus-ring flex-1">
+                                        Book Appointment
+                                    </a>
+                                    <a href="tel:091812345678"
+                                        class="inline-flex items-center justify-center px-5 py-3 rounded-2xl border border-emerald-200 bg-white/80 text-emerald-800 font-extrabold hover:bg-emerald-50 focus-ring flex-1">
+                                        Call Now
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer -->
+                    <footer
+                        class="mt-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-sm text-slate-600">
+                        <span>© <span id="year"></span> RosarioVets. NAP: RosarioVets • Rosario, La Union •
+                            091812345678</span>
+                        <a href="#top"
+                            class="font-semibold text-emerald-800 hover:text-emerald-900 focus-ring rounded-lg px-2 py-1">Back
+                            to top ↑</a>
+                    </footer>
+                </div>
+            </section>
+        </main>
+
+        <script>
+            // Mobile menu toggle
+            const menuBtn = document.getElementById("menuBtn");
+            const mobileMenu = document.getElementById("mobileMenu");
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isOpen = !mobileMenu.classList.contains("hidden");
+                    mobileMenu.classList.toggle("hidden");
+                    menuBtn.setAttribute("aria-expanded", String(!isOpen));
+                });
+            }
+
+            // Footer year
+            document.getElementById("year").textContent = String(new Date().getFullYear());
+
+            // Form (front-end demo only)
+            const form = document.getElementById("bookingForm");
+            const statusEl = document.getElementById("formStatus");
+
+            form?.addEventListener("submit", (e) => {
+                e.preventDefault();
+                statusEl.textContent = "Yay! We received your request (demo). Connect this to your booking system or email service.";
+                form.reset();
+            });
+        </script>
+    </body>
+</body>
+
+</html>
